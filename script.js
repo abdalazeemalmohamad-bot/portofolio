@@ -20,3 +20,16 @@ themeButton.addEventListener("click", function () {
         themeButton.textContent = "Dark Mode";
     }
 });
+// Hover over afbeeldingen
+document.querySelectorAll("img").forEach(function (image) {
+    image.addEventListener("mouseenter", function () {
+        console.log("De gebruiker hovert over een afbeelding.");
+    });
+});
+
+// Klikken op links
+document.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        console.log("De gebruiker heeft op een link geklikt.");
+    });
+});
