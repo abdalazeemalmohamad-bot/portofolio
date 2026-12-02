@@ -304,3 +304,35 @@ body {
   object-fit: cover;
   border-radius: 12px;
 }
+/* Dark mode */
+
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .card,
+.dark-mode .contact-container,
+.dark-mode .overmij-container,
+.dark-mode .mijland-container > div {
+    background-color: #252525;
+    color: white;
+}
+
+.dark-mode p,
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3 {
+    color: #eeeeee;
+}
+
+/* Light and dark mode button */
+
+#theme-button {
+    padding: 8px 15px;
+    background-color: royalblue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
