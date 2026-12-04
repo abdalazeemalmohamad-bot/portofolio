@@ -52,3 +52,16 @@ const welkom = document.getElementById("welkom");
 if (welkom) {
     welkom.textContent = begroeting;
 }
+// Hamburger menu
+
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("nav-links");
+
+if (hamburger && navLinks) {
+    hamburger.addEventListener("click", function () {
+        const isOpen = navLinks.classList.toggle("open");
+
+        hamburger.textContent = isOpen ? "✕" : "☰";
+        hamburger.setAttribute("aria-expanded", isOpen);
+    });
+}

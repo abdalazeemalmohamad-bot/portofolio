@@ -419,3 +419,48 @@ body {
     max-width: 450px;
     height: auto;
 }
+/* Hamburger menu */
+
+#hamburger {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+#nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Hamburger menu op mobiel */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        justify-content: space-between;
+    }
+
+    #hamburger {
+        display: block;
+    }
+
+    #nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    #nav-links.open {
+        display: flex;
+    }
+
+    #nav-links a {
+        width: 100%;
+        text-align: center;
+    }
+}
