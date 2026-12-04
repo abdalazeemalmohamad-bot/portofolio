@@ -336,3 +336,11 @@ body.dark-mode {
     border-radius: 8px;
     cursor: pointer;
 }
+
+/* Welkomstbericht */
+
+#welkom {
+    text-align: center;
+    font-size: 28px;
+    margin: 20px 0;
+}

@@ -33,3 +33,22 @@ document.querySelectorAll("a").forEach(function (link) {
         console.log("De gebruiker heeft op een link geklikt.");
     });
 });
+// Welkomstbericht op basis van tijd
+const uur = new Date().getHours();
+let begroeting;
+
+if (uur >= 6 && uur < 12) {
+    begroeting = "Goedemorgen!";
+} else if (uur >= 12 && uur < 18) {
+    begroeting = "Goedemiddag!";
+} else if (uur >= 18) {
+    begroeting = "Goedeavond!";
+} else {
+    begroeting = "Goedenacht!";
+}
+
+const welkom = document.getElementById("welkom");
+
+if (welkom) {
+    welkom.textContent = begroeting;
+}
